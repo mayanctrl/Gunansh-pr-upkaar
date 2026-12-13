@@ -19,14 +19,12 @@ export const TulipEmblem: React.FC<IconProps & { width?: number; height?: number
     className={className}
     aria-hidden="true"
   >
-    {/* Stem */}
     <path
       d="M20 21C19.6 28.5 19.8 36.5 21 44"
       stroke="#7D8F6D"
       strokeWidth="1.6"
       strokeLinecap="round"
     />
-    {/* Left leaf */}
     <path
       d="M20 38C15 35 12 29.5 12.5 24.5C15.5 27.5 18 32 20 36.5"
       fill="#EBF0E6"
@@ -34,7 +32,6 @@ export const TulipEmblem: React.FC<IconProps & { width?: number; height?: number
       strokeWidth="1.35"
       strokeLinejoin="round"
     />
-    {/* Right leaf */}
     <path
       d="M20.3 39C24.8 36 27.8 31 27.5 26.2C24.5 28.8 22 33.2 20.3 37.5"
       fill="#EBF0E6"
@@ -42,7 +39,6 @@ export const TulipEmblem: React.FC<IconProps & { width?: number; height?: number
       strokeWidth="1.35"
       strokeLinejoin="round"
     />
-    {/* Outer petals */}
     <path
       d="M20 22C13.8 22 10.5 17 11.4 9.5C14.8 10.6 17.5 13 20 16.5C22.5 13 25.2 10.6 28.6 9.5C29.5 17 26.2 22 20 22Z"
       fill="#F8DDE3"
@@ -50,13 +46,77 @@ export const TulipEmblem: React.FC<IconProps & { width?: number; height?: number
       strokeWidth="1.4"
       strokeLinejoin="round"
     />
-    {/* Center petal */}
     <path
       d="M20 22C16.6 20 15.6 13.8 20 6C24.4 13.8 23.4 20 20 22Z"
       fill="#F3C9D4"
       stroke="#89475A"
       strokeWidth="1.4"
       strokeLinejoin="round"
+    />
+  </svg>
+);
+
+/** Layered botanical tulip cluster for Hero depth & Final Bloom */
+export const TulipGardenSilhouette: React.FC<IconProps & { side?: 'left' | 'right' }> = ({
+  className = '',
+  side = 'left',
+}) => (
+  <svg
+    width="120"
+    height="160"
+    viewBox="0 0 120 160"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    className={`${side === 'right' ? '-scale-x-100' : ''} ${className}`}
+    aria-hidden="true"
+  >
+    {/* Tall tulip */}
+    <path
+      d="M52 152C50 116 54 84 62 56"
+      stroke="#8C9E7D"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeOpacity="0.65"
+    />
+    <path
+      d="M52 132C35 120 26 98 28 79C39 92 47 110 52 128"
+      fill="#EBF0E6"
+      fillOpacity="0.72"
+      stroke="#8C9E7D"
+      strokeWidth="1.2"
+      strokeOpacity="0.6"
+    />
+    <path
+      d="M62 58C48 56 42 44 45 27C52 30 58 37 63 45C68 37 74 30 81 27C84 44 76 56 62 58Z"
+      fill="#F8DDE3"
+      fillOpacity="0.72"
+      stroke="#89475A"
+      strokeWidth="1.25"
+      strokeOpacity="0.55"
+    />
+    <path
+      d="M62 58C55 52 54 37 63 20C72 37 70 52 62 58Z"
+      fill="#F3C9D4"
+      fillOpacity="0.78"
+      stroke="#89475A"
+      strokeWidth="1.25"
+      strokeOpacity="0.55"
+    />
+    {/* Companion bud */}
+    <path
+      d="M84 152C84 126 88 108 94 90"
+      stroke="#8C9E7D"
+      strokeWidth="1.3"
+      strokeLinecap="round"
+      strokeOpacity="0.55"
+    />
+    <path
+      d="M94 92C86 90 82 82 84 72C89 74 93 79 95 84C98 79 102 75 106 73C108 83 103 91 94 92Z"
+      fill="#F9E4E9"
+      fillOpacity="0.8"
+      stroke="#89475A"
+      strokeWidth="1.15"
+      strokeOpacity="0.5"
     />
   </svg>
 );
@@ -97,7 +157,7 @@ export const MiniPetalAccent: React.FC<IconProps & { size?: number }> = ({
     <path
       d="M10 2.5C13 6 14.5 10.5 10 17.5C5.5 10.5 7 6 10 2.5Z"
       fill="#F8DDE3"
-      fillOpacity="0.7"
+      fillOpacity="0.72"
       stroke="#DFC8C3"
       strokeWidth="1.1"
     />
@@ -121,26 +181,6 @@ export const ChevronDownIcon: React.FC<IconProps> = ({ className = '' }) => (
       strokeLinecap="round"
       strokeLinejoin="round"
     />
-  </svg>
-);
-
-export const CameraIcon: React.FC<IconProps> = ({ className = '' }) => (
-  <svg
-    width="24"
-    height="24"
-    viewBox="0 0 24 24"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    className={className}
-    aria-hidden="true"
-  >
-    <path
-      d="M4 8.5C4 7.4 4.9 6.5 6 6.5H8L9.5 4.5H14.5L16 6.5H18C19.1 6.5 20 7.4 20 8.5V17.5C20 18.6 19.1 19.5 18 19.5H6C4.9 19.5 4 18.6 4 17.5V8.5Z"
-      stroke="#89475A"
-      strokeWidth="1.5"
-      strokeLinejoin="round"
-    />
-    <circle cx="12" cy="13" r="3.2" stroke="#89475A" strokeWidth="1.5" />
   </svg>
 );
 
